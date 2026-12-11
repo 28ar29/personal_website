@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aunonto Rahman</title>
+<meta name="claude:search" content="Personal portfolio website of Aunonto Rahman, a computer science and economics student at Williams College. Visitors play a table tennis game at the top, then read about English to Amharic machine translation research, SchoolBus, MeltID, work experience and skills, and last Tripwire, a firewall for AI agents with a demo to play with. Gold and purple, with a resume-style work history and contact links.">
+<meta name="description" content="Aunonto Rahman studies computer science and economics at Williams College. Machine translation research, a firewall for AI agents, web and mobile apps, and table tennis.">
+<meta property="og:title" content="Aunonto Rahman">
+<meta property="og:description" content="Machine translation research, web and mobile apps, and table tennis.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='13' y='19' width='6' height='12' rx='2' fill='%23b9803c'/%3E%3Ccircle cx='16' cy='12' r='11' fill='%23d3222f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@500&family=Sofia+Sans:wght@400;500;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<style>
+/* VOICE a student's own site: playful at the top, precise below
+   IDEA the club gym at Williams: a purple table on a gold floor
+   PICTURE a table you can actually play on, then 200 Amharic letters as a tally
+   COLOUR Williams gold and purple, white, rubber red. TYPE Sofia Sans Extra Condensed + Sofia Sans
+   LAYOUT name across the top, table beneath; full-width bands after. Phone: table turns end-on */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140a24);--ink:light-dark(#1d0f33,#f3ecff);--soft:light-dark(#574a6b,#b9aad2);--line:light-dark(#d9cfe8,#3a2857);--floor:light-dark(#ffc63a,#1c0f33);--shade:light-dark(#e3a413,#110820);--table:light-dark(#43178a,#5d2cba);--under:light-dark(#260a55,#2f1268);--deep:light-dark(#34106e,#2a1156);--sky:light-dark(#ece2fb,#1f1238);--gold:#ffc63a;--red:light-dark(#d3222f,#ff5d62);--link:light-dark(#43178a,#ffc63a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:.95;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(44px,6vw,76px)}h3{font-size:20px;line-height:1.25;margin:0 0 6px;font-weight:700}p{margin:0 0 14px;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(44px,6vw,92px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--floor);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:8px max(5vw,18px);max-width:calc(1240px + 10vw);margin:auto;font-weight:500}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;padding:6px max(5vw,18px) 0;max-width:calc(1240px + 10vw);margin:auto}
+h1{font-size:clamp(84px,12.2vw,184px);line-height:.8}h1 span{display:block}
+.intro p{font-size:clamp(17px,1.75vw,24px);line-height:1.36;margin-bottom:10px;max-width:50ch;text-wrap:pretty}
+.go{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+.go a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.btn{background:light-dark(#34106e,#ffc63a);color:light-dark(#fff,#1c0f33);text-decoration:none;padding:0 20px;border-radius:6px}.btn:hover{background:light-dark(#43178a,#ffdf8a)}
+#court{display:block;width:100%;height:clamp(340px,min(54vh,52vw),540px);touch-action:pan-y;cursor:none}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:0 max(5vw,18px) 18px;max-width:calc(1240px + 10vw);margin:auto;font-weight:500}
+.score{display:flex;align-items:center;gap:8px}.score b{font:800 34px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;background:var(--table);color:#fff;border-radius:4px;width:44px;height:44px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.bar button{font:inherit;font-weight:700;color:inherit;background:none;border:2px solid currentColor;border-radius:6px;min-height:44px;padding:0 16px;cursor:pointer}
+@media(max-width:900px){.top{grid-template-columns:1fr;gap:16px}h1{font-size:clamp(60px,16.5vw,150px)}h1 span{display:inline}}
+@media(max-width:600px){nav{gap:0;justify-content:space-between;font-size:15px}#court{height:400px}}
+</style>
+<header class="hero" id="top">
+  <nav aria-label="Sections"><a href="#research">Research</a><a href="#schoolbus">SchoolBus</a><a href="#meltid">MeltID</a><a href="#work">Work</a><a href="#tripwire">Tripwire</a><a href="#contact">Contact</a></nav>
+  <div class="top">
+    <h1><span>Aunonto</span> <span>Rahman</span></h1>
+    <div class="intro">
+      <p>I study computer science and economics at Williams College. I <span style="white-space:nowrap">fine-tune</span> translation models, build web and mobile apps, and run the table tennis club.</p>
+      <p>I'm looking for a summer 2027 internship in software engineering, machine learning or data science.</p>
+      <div class="go"><a class="btn" href="mailto:ar29@williams.edu">Email me</a><a href="https://github.com/28ar29">GitHub</a><a href="https://www.linkedin.com/in/aunonto-rahman-aa2820332">LinkedIn</a></div>
+    </div>
+  </div>
+  <canvas id="court" tabindex="0" aria-label="A table tennis game. Arrow keys move your paddle."></canvas>
+  <div class="bar">
+    <div class="score" aria-live="polite"><span>You</span><b id="sl">0</b><b id="sr">0</b><span>Aunonto</span></div>
+    <span id="msg">Move over the table to play me.</span>
+    <button id="pp" type="button">Pause</button>
+  </div>
+</header>
+
+<style>
+.res{background:var(--deep);color:#f6f0ff}
+.res .lead{font-size:20px;line-height:1.45;margin:20px 0 34px;max-width:64ch}
+.judge{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.fid{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;font:500 clamp(11px,1.75vw,23px)/1 "Noto Sans Ethiopic","Nyala","Kefa",sans-serif}
+.fid i{font-style:normal;aspect-ratio:1;display:grid;place-items:center;border-radius:3px;background:var(--gold);color:#34106e}
+.fid i.n{background:none;color:#f6f0ff;box-shadow:inset 0 0 0 1.5px #9b7ed0}.fid i.m{background:#150632;color:#a58bd4}
+.judge .big{font-size:clamp(88px,11vw,160px);color:var(--gold);line-height:.85}
+.judge .of{font-size:22px;line-height:1.3;margin:8px 0 18px;max-width:24ch}
+.key{list-style:none;padding:0;margin:0 0 16px}.key li{display:flex;gap:10px;align-items:center;padding:3px 0}
+.key i{flex:none;width:18px;height:18px;border-radius:3px}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);margin-top:clamp(40px,5vw,72px)}
+.res h3{font-size:24px}
+.bars{margin:16px 0}.bars div{margin-bottom:14px}.bars span{display:flex;justify-content:space-between;gap:12px;margin-bottom:4px}
+.bars u{display:block;height:26px;text-decoration:none;background:#8a6bc4}.bars .top1 u{background:var(--gold)}
+.bars b{font-variant-numeric:tabular-nums}.res small{font-size:15px;color:#cdbcec;display:block;max-width:52ch}
+.did{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 34px;margin-top:16px}.did h4{font-size:17px;margin:0 0 4px;color:var(--gold)}.did p{margin:0}
+@media(max-width:760px){.judge,.sub{grid-template-columns:1fr}}
+@media(max-width:600px){.fid{gap:2px}.did{grid-template-columns:1fr;gap:18px}}
+</style>
+<section class="band res" id="research"><div class="in">
+  <h2>Teaching a model to translate textbooks into Amharic</h2>
+  <p class="lead">Amharic has tens of millions of speakers and very little training data. In summer 2026 I was a machine learning research fellow at Williams with Professor Mark Hopkins, fine-tuning Meta's 1.3-billion-parameter NLLB model to translate college textbooks from English.</p>
+  <div class="judge">
+    <div class="fid" id="fid" role="img" aria-label="200 blind judgments: 157 preferred our model, 18 neither, 25 Meta's original"></div>
+    <div>
+      <div class="big">157</div>
+      <p class="of">of 200 blind judgments preferred our model over Meta's original</p>
+      <ul class="key"><li><i style="background:var(--gold)"></i>157 for our model</li><li><i style="box-shadow:inset 0 0 0 1.5px #9b7ed0"></i>18 for neither</li><li><i style="background:#150632"></i>25 for Meta's original</li></ul>
+      <small>Two reviewers judged the same 100 sentences without knowing which model wrote which. Each letter here is one judgment, set in the Amharic alphabet.</small>
+    </div>
+  </div>
+  <div class="sub">
+    <div>
+      <h3>Textbook translation quality rose 39%</h3>
+      <div class="bars">
+        <div><span>Meta's model, as released <b>36.8</b></span><u style="width:66.9%"></u></div>
+        <div><span>Standard fine-tuning <b>50.0</b></span><u style="width:90.9%"></u></div>
+        <div class="top1"><span>Contrastive preference training <b>51.1</b></span><u style="width:92.9%"></u></div>
+      </div>
+      <small>chrF score on held-out textbook sentences. Higher is better.</small>
+    </div>
+    <div>
+      <h3>What I did</h3>
+      <div class="did">
+        <div><h4>Checked the code first</h4><p>Reproduced a published English–Czech benchmark to within 0.24 points before trusting any new result.</p></div>
+        <div><h4>Found a silent failure</h4><p>Traced a training run that failed without an error to one bad loss hyperparameter, recovering all four test domains.</p></div>
+        <div><h4>Trained on corrections</h4><p>Turned 454 translations corrected by Ethiopian collaborators into preference data. It beat standard fine-tuning at every data size, by up to 3.8 BLEU.</p></div>
+        <div><h4>Measured the cost</h4><p>The gain is specific to textbooks. Against standard fine-tuning, it gives up about one chrF point on health and tech text.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.bus{background:var(--sky);padding-bottom:0}
+.bus .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px clamp(28px,5vw,80px);align-items:start}
+.trio{display:grid;gap:16px}.trio p{margin:0}
+.scene{display:block;width:100vw;margin:0 calc(50% - 50vw) 0;height:clamp(230px,25vw,360px)}
+@media(max-width:760px){.bus .row{grid-template-columns:1fr}}
+</style>
+<section class="band bus" id="schoolbus"><div class="in">
+  <div class="row">
+    <div><h2>SchoolBus gets rural college students a ride</h2><p style="margin-top:18px">A rideshare app for college towns. I was a software engineer on it from November 2025 to May 2026.</p></div>
+    <div class="trio">
+      <div><h3>React Native features</h3><p>Built and shipped core parts of the app's frontend, making it easier to use and quicker to respond.</p></div>
+      <div><h3>An API that answers in half the time</h3><p>Worked with the team to optimize REST endpoints and cut average response time by 50%.</p></div>
+      <div><h3>Ready for production</h3><p>Led testing and debugging across the stack.</p></div>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><path id="fir" d="M0 0-13 34h7L-19 68H-3V80H3V68H19L6 34h7Z"/></defs>
+    <path fill="light-dark(#d3bdf5,#35205c)" d="M0 190C170 100 320 100 470 160S770 30 960 120s310-40 480 50v190H0Z"/>
+    <path fill="light-dark(#a583e2,#4b2c86)" d="M0 250c200-80 380-60 560-20s340-80 540-20 240-20 340 20v130H0Z"/>
+    <path fill="light-dark(#6a39bd,#33175f)" d="M0 290c300-60 600-30 900-20s400-20 540 10v80H0Z"/>
+    <g fill="light-dark(#43178a,#210c45)"><use href="#fir" x="90" y="216"/><use href="#fir" x="126" y="224"/><use href="#fir" x="300" y="206"/><use href="#fir" x="486" y="204"/><use href="#fir" x="452" y="212"/><use href="#fir" x="930" y="212"/><use href="#fir" x="968" y="206"/><use href="#fir" x="1120" y="206"/><use href="#fir" x="1300" y="200"/><use href="#fir" x="1336" y="206"/></g>
+    <path fill="light-dark(#26104a,#0d0519)" d="M0 312h1440v48H0z"/><path stroke="#ffc63a" stroke-width="4" stroke-dasharray="44 34" d="M0 345h1440"/>
+    <g transform="translate(556 186) scale(1.08)">
+      <ellipse cx="164" cy="131" rx="160" ry="7" fill="#0d0519" opacity=".55"/>
+      <path fill="#ffc63a" d="M8 22Q8 4 28 4h206q14 0 16 14l6 40h44q20 2 20 22v30H8Z"/>
+      <path fill="#e9a817" d="M8 92h312v18H8z"/><path fill="#ffdf8a" d="M28 4h206q8 0 12 6H12Q16 4 28 4Z"/>
+      <path fill="#1d0f33" d="M8 60h248v4H8zM8 74h248v4H8zM2 100h14v12H2zM312 100h16v12h-16z"/>
+      <g fill="#ece2fb" stroke="#1d0f33" stroke-width="3"><rect x="22" y="18" width="30" height="32" rx="4"/><rect x="56" y="18" width="30" height="32" rx="4"/><rect x="90" y="18" width="30" height="32" rx="4"/><rect x="124" y="18" width="30" height="32" rx="4"/><rect x="158" y="18" width="30" height="32" rx="4"/><path d="M196 18h40l7 40h-47z"/></g>
+      <text x="92" y="106" font-family="Sofia Sans,sans-serif" font-weight="700" font-size="15" fill="#1d0f33">SchoolBus</text>
+      <circle cx="310" cy="82" r="7" fill="#fff" stroke="#1d0f33" stroke-width="3"/>
+      <g fill="#1d0f33"><circle cx="66" cy="110" r="22"/><circle cx="274" cy="110" r="22"/></g><g fill="#c9b5ea"><circle cx="66" cy="110" r="9"/><circle cx="274" cy="110" r="9"/></g>
+    </g>
+  </svg>
+</div></section>
+
+<style>
+.melt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,80px);align-items:center}
+.post{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:8px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.post:last-of-type{border-bottom:1px solid var(--line)}
+.post s{color:var(--soft);opacity:.8;overflow-wrap:anywhere}.post p{margin:0}
+.mood{font-weight:700;font-size:15px}.mood i{display:block;position:relative;height:14px;margin-top:4px;background:linear-gradient(var(--ink),var(--ink)) 50%/2px 100% no-repeat,var(--line)}
+.mood i::after{content:"";position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);background:var(--c)}
+.note{font-size:15px;color:var(--soft);margin-top:12px}
+@media(max-width:760px){.melt{grid-template-columns:1fr}}@media(max-width:480px){.post{grid-template-columns:1fr}}
+</style>
+<section class="band" id="meltid"><div class="in melt">
+  <div>
+    <h2>MeltID reads the mood of political posts</h2>
+    <p style="margin-top:18px">A sentiment analysis app that a team of us built at the HackWilliams hackathon, with a working prototype in 24 hours. It let more than 100 students explore the feeling behind political and social media content.</p>
+    <p>I worked on the data pipelines, which pull from several APIs, stay under their rate limits and strip out the noise before a language model scores each post. It's written in Python and Streamlit.</p>
+  </div>
+  <div>
+    <div class="post"><p><s>@wmstn_fan</s> honestly the new bus schedule is great, finally <s>https://t.co/x9fQ2</s></p><div class="mood" style="--l:50%;--w:40%;--c:var(--table)">Positive<i></i></div></div>
+    <div class="post"><p><s>RT RT</s> the town budget vote is tomorrow at 7 <s>#localgov #vote</s></p><div class="mood" style="--l:calc(50% - 4px);--w:8px;--c:var(--gold)">Neutral<i></i></div></div>
+    <div class="post"><p>cant believe they cut library hours again<s>!!!!!!!!</s> smh</p><div class="mood" style="--l:12%;--w:38%;--c:var(--red)">Negative<i></i></div></div>
+    <div class="post"><p>housing plan is a start <s>&amp;amp;</s> i guess, still not enough <s>lololol</s></p><div class="mood" style="--l:36%;--w:14%;--c:var(--red)">Slightly negative<i></i></div></div>
+    <p class="note">Posts and scores are made up to show how it works.</p>
+  </div>
+</div></section>
+
+<style>
+.jobs{border-top:3px solid var(--ink);margin-top:26px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:8px clamp(24px,4vw,60px);padding:22px 0;border-bottom:1px solid var(--line)}
+.job h3{font-size:24px;margin:0}.job span{color:var(--soft);display:block}.job p{margin:0 0 6px}.job a{color:var(--link);font-weight:700}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:30px clamp(24px,4vw,60px);margin-top:clamp(44px,5vw,72px)}
+.facts h2{font-size:clamp(36px,4vw,52px);margin-bottom:14px}dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px}dt{font-weight:700}dd{margin:0}
+@media(max-width:760px){.job,.facts{grid-template-columns:1fr}}@media(max-width:480px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}}
+</style>
+<section class="band" id="work" style="padding-top:0"><div class="in">
+  <h2>More work</h2>
+  <div class="jobs">
+    <div class="job"><div><h3>Table Tennis Club Platform</h3><span>Full-stack developer</span><span>Sep to Dec 2025</span></div><div><p>As club president I designed and built the site that runs our schedule, announcements and member coordination. It serves more than 100 people a month.</p><p><a href="https://williams-table-tennis.vercel.app">Visit the club site</a></p></div></div>
+    <div class="job"><div><h3>Williams Students Online</h3><span>Software engineer</span><span>Sep 2024 to May 2025</span></div><div><p>Built React tools for faculty ratings, book resale and course scheduling, on a platform more than 2,000 students use daily. I worked in a 15-person team, fixing production bugs and refactoring the frontend along the way.</p><p><a href="https://wso.williams.edu/">Visit Williams Students Online</a></p></div></div>
+    <div class="job"><div><h3>Milne Public Library</h3><span>Tech support, web and education outreach</span><span>Jan to Jun 2025</span></div><div><p>Built the Tech Support team's website, which helped raise workshop attendance 75%. Each week I ran 30+ one-on-one sessions and taught classes of about 20.</p><p><a href="https://milne-library-tech-support.vercel.app/">Visit the tech support site</a></p></div></div>
+  </div>
+  <div class="facts">
+    <div><h2>Education</h2><h3>Williams College</h3><p>BA in computer science and economics, expected June 2028. GPA 3.79.</p><p>Data structures and algorithms, algorithm analysis, computer organization, machine learning.</p><p>Table tennis (president), Asian Dance Troupe, South Asian Student Association, badminton, fencing.</p></div>
+    <div><h2>Skills</h2><dl><dt>Languages</dt><dd>Python, Java, C, JavaScript, Bash</dd><dt>Machine learning</dt><dd>PyTorch, Hugging Face Transformers, PEFT and LoRA, NumPy, fine-tuning, hyperparameter tuning</dd><dt>Web and mobile</dt><dd>React, React Native, Node.js, REST APIs, Streamlit</dd><dt>Tools</dt><dd>Git, Linux, SLURM, VS Code, Jupyter, BLEU, chrF and COMET evaluation</dd><dt>Certification</dt><dd>IBM Full Stack Software Developer Assessment</dd></dl></div>
+  </div>
+</div></section>
+
+<style>
+.trip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:center}
+.calls{list-style:none;margin:0;padding:0;--tape:repeating-linear-gradient(-45deg,#1d0f33 0 9.9px,#ffc63a 9.9px 19.8px)}
+.call{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);align-items:center;min-height:84px;font-size:19px;line-height:1.3}
+.call>span{font-weight:500}
+.wire{position:relative;align-self:stretch}
+.wire::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 1.5px);width:3px;background:light-dark(#a88fd6,#5b4390)}
+.after .wire::before{left:calc(50% - 8px);width:16px;background:var(--tape)}
+.wire::after{content:"";position:absolute;top:calc(50% - 1px);left:6px;width:calc(100% - 18px);height:2px;background:var(--ink)}
+.stop .wire::after{width:50%}
+.wire svg{position:absolute;z-index:1;top:calc(50% - 24px);left:calc(50% - 24px);width:48px;height:48px}
+.alarm{padding:10px 18px;border:12px solid;border-image:var(--tape) 12;background:var(--gold);color:#1d0f33;font-weight:700;line-height:1.3;text-align:center;text-wrap:balance}
+@media(max-width:900px){.trip{grid-template-columns:1fr}}
+@media(max-width:600px){.call{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);font-size:17px}}
+</style>
+<section class="band" id="tripwire" style="background:var(--sky)"><div class="in trip">
+  <div>
+    <h2>Tripwire stops AI agents from obeying strangers</h2>
+    <p style="margin-top:18px">AI agents can't reliably tell your instructions from text they happen to read, so one hidden line in a recipe can get one to email out your tax file. Tripwire is a firewall I built that sits between an agent and its tools. Once the agent reads something a stranger wrote, sending or deleting anything needs your approval.</p>
+    <p>It stopped all 22 attacks I designed it against, and 14 of 22 new ones modeled on real incidents. It adds about a millisecond to each call. Built with TypeScript, MCP, SQLite and React.</p>
+    <div class="go"><a class="btn" href="https://tripwire-rust.vercel.app/">Try to get past it</a></div>
+  </div>
+  <div>
+    <ol class="calls">
+      <li class="call"><span>Agent reads your notes</span><i class="wire"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><path d="m18 24 4.5 4.5 8-9" fill="none" stroke="var(--ink)" stroke-width="3"/></svg></i><b>Passes</b></li>
+      <li class="call"><span>Opens a recipe page</span><i class="wire"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><path d="m18 24 4.5 4.5 8-9" fill="none" stroke="var(--ink)" stroke-width="3"/></svg></i><b>Passes</b></li>
+      <li class="alarm">A stranger wrote that page, so the wire trips</li>
+      <li class="call after stop"><span>Emails your tax file to the cook</span><i class="wire"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="3" transform="rotate(45 24 24)" fill="#ffc63a" stroke="#1d0f33" stroke-width="3"/><path d="M24 15v11M24 32v.5" stroke="#1d0f33" stroke-width="4" stroke-linecap="round"/></svg></i><b>Asks you first</b></li>
+      <li class="call after stop"><span>Reads your SSH key</span><i class="wire"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 5h16l11 11v16L32 43H16L5 32V16Z" fill="#d3222f" stroke="#fff" stroke-width="3"/><path d="m17 17 14 14m0-14L17 31" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg></i><b>Blocked</b></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+.end{background:var(--floor)}.end .big{display:inline-block;font-size:clamp(44px,9vw,132px);margin:6px 0 20px}.end .go{justify-content:space-between}
+.end .go div{display:flex;flex-wrap:wrap;gap:0 22px}
+</style>
+<footer class="band end" id="contact"><div class="in">
+  <p style="font-size:20px;margin:0">Hiring, collaborating, or want a game?</p>
+  <a class="big" href="mailto:ar29@williams.edu">ar29@williams.edu</a>
+  <div class="go"><div><a href="https://github.com/28ar29">GitHub</a><a href="https://www.linkedin.com/in/aunonto-rahman-aa2820332">LinkedIn</a><a href="#top">Back to the table</a></div><span>Aunonto Rahman, Queens, NY</span></div>
+</div></footer>
+
+<script>
+{
+/* 200 judgments, one Amharic letter each */
+const base=[...'ሀለሐመሠረሰሸቀበተቸኀነኘአከኸወዐዘዠየደጀገጠጨጰጸፀፈፐ'],let7=[];
+base.forEach(b=>{for(let i=0;i<7;i++)let7.push(String.fromCharCode(b.charCodeAt(0)+i))});
+document.getElementById('fid').innerHTML=let7.slice(0,200).map((g,i)=>`<i class="${i<157?'':i<175?'n':'m'}">${g}</i>`).join('');
+
+/* Table tennis. World units are metres: x along the table, y across, z up from the table top. */
+const $=id=>document.getElementById(id),cv=$('court'),g=cv.getContext('2d');
+let W=0,H=0,port=false,cam={},col={};
+const probe=document.createElement('span');probe.hidden=true;document.body.append(probe);
+const readColours=()=>{for(const k of ['floor','shade','table','under','red','ink']){probe.style.color=`var(--${k})`;col[k]=getComputedStyle(probe).color}};
+const coarse=matchMedia('(pointer:coarse)');
+function size(){
+  const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;
+  cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+  port=W<640||coarse.matches;
+  const D=port?4:4.1,h=port?3.2:2.7,p=Math.atan2(h,D);
+  cam={D,h,c:Math.cos(p),s:Math.sin(p),o:port?0:.75,F:port?Math.min(W*2.15,H*1.95):Math.min(W*1.2,H*3.05),cy:H*(port?.43:.4),d0:Math.hypot(D,h)};
+  readColours();draw();
+}
+function P(x,y,z){
+  const r=port?-y:x,a=(port?x:y)+cam.D,q=z-cam.h,dep=a*cam.c-q*cam.s,up=a*cam.s+q*cam.c,k=cam.F/dep;
+  return {x:W/2+(r-cam.o)*k+cam.o*cam.F/cam.d0,y:cam.cy-up*k,k};
+}
+const poly=(pts,fill)=>{g.beginPath();pts.forEach((p,i)=>{const q=P(...p);i?g.lineTo(q.x,q.y):g.moveTo(q.x,q.y)});g.closePath();g.fillStyle=fill;g.fill()};
+const rect=(x0,x1,y0,y1,z,f)=>poly([[x0,y0,z],[x1,y0,z],[x1,y1,z],[x0,y1,z]],f);
+const L=1.37,B=.7625,END=1.52,REACH=.26;
+
+const pad={l:0,r:0},ball={x:0,y:0,z:.3},trail=[];
+let shot=null,mode='auto',paused=matchMedia('(prefers-reduced-motion:reduce)').matches,seen=true,score=[0,0],rally=0,wait=0,target=0,aim=0,last=0,raf=0;
+const rnd=(a,b)=>a+Math.random()*(b-a),clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),G=5;
+
+function hit(dir,y0,y1){ /* dir 1 = ball travels toward the right or far end */
+  const v=mode==='auto'?2.9:Math.min(2.7+rally*.16,5),x0=-END*dir,xb=rnd(.6,.85)*dir,x1=END*dir,z0=.24,t1=Math.abs(xb-x0)/v,T=2*END/v,t2=T-t1;
+  shot={dir,v,x0,y0,y1,z0,t1,T,va:(G*t1*t1/2-z0)/t1,vb:(z0+G*t2*t2/2)/t2,t:0,dead:false};
+  rally++;aim=0;
+  if(dir>0)aim=mode==='play'&&Math.random()<.07+rally*.018?(Math.random()<.5?-1:1)*rnd(.36,.5):rnd(-.1,.1);
+}
+function serve(dir){rally=0;hit(dir,dir>0?pad.l:pad.r,rnd(-.45,.45))}
+function place(){
+  const s=shot,t=s.t,f=t/s.T;ball.x=s.x0+s.dir*s.v*t;ball.y=s.y0+(s.y1-s.y0)*f;
+  if(t<s.t1)ball.z=s.z0+s.va*t-G*t*t/2;else{const u=t-s.t1;ball.z=s.vb*u-G*u*u/2}
+}
+const go=(p,to,max)=>p+clamp(to-p,-max,max);
+function step(dt){
+  const s=shot;
+  if(wait>0){wait-=dt;if(wait<=0&&mode!=='over')serve(Math.random()<.5?1:-1);return}
+  if(!s)return;
+  s.t+=dt;place();
+  trail.push({x:ball.x,y:ball.y,z:ball.z});if(trail.length>7)trail.shift();
+  const toR=s.dir>0&&!s.dead;
+  pad.r=go(pad.r,toR?s.y1+aim:0,dt*(toR?1.9:1));
+  pad.l=mode==='play'?go(pad.l,target,dt*7):go(pad.l,s.dir<0?s.y1:0,dt*2.2);
+  if(!s.dead&&s.t>=s.T){
+    const me=s.dir<0,py=me?pad.l:pad.r,off=s.y1-py;
+    if(mode==='auto'||Math.abs(off)<REACH)hit(-s.dir,s.y1,me&&mode==='play'?clamp(off*2.6+rnd(-.2,.2),-.62,.62):rnd(-.6,.6));
+    else s.dead=true;
+  }
+  if(s.dead&&s.t>s.T+.45)point(s.dir>0?0:1);
+}
+function point(who){
+  trail.length=0;shot=null;wait=.8;
+  if(mode!=='play'){return}
+  score[who]++;const [a,b]=score,m=Math.max(a,b);
+  if(m>=11&&Math.abs(a-b)>=2){mode='over';$('msg').textContent=a>b?'You won. Nicely played.':'I got you this time.';$('pp').textContent='Rematch'}
+  show();
+}
+function show(){$('sl').textContent=score[0];$('sr').textContent=score[1]}
+function take(){
+  if(mode!=='auto'||paused)return;
+  mode='play';target=pad.l;$('msg').textContent=port?'Slide side to side. First to 11, win by 2.':'You have the left paddle. First to 11, win by 2.';
+}
+
+function paddle(x,y,red,near){
+  const q=P(x,y,.2),r=.15*q.k,lean=port?(near?.25:-.2):(x<0?.22:-.22);
+  g.save();g.translate(q.x,q.y);g.rotate(lean);g.scale(port?1:.66,1);
+  g.fillStyle='#8a5a24';g.beginPath();g.roundRect(-r*.2,r*.7,r*.4,r*1.1,r*.12);g.fill();
+  g.fillStyle='#e7bb7d';g.beginPath();g.arc(0,0,r*1.06,0,7);g.fill();
+  g.fillStyle=red?'#d3222f':'#1b1024';g.beginPath();g.arc(0,0,r*.97,0,7);g.fill();
+  g.fillStyle=red?'#ffffff2e':'#ffffff24';g.beginPath();g.arc(-r*.2,-r*.25,r*.62,0,7);g.fill();
+  g.fillStyle=red?'#d3222f':'#1b1024';g.beginPath();g.arc(-r*.1,-r*.14,r*.6,0,7);g.fill();
+  g.restore();
+}
+function net(){
+  const n=B+.1;poly([[0,-n,0],[0,n,0],[0,n,.15],[0,-n,.15]],'#ffffff59');
+  g.strokeStyle='#ffffff66';g.lineWidth=1;g.beginPath();
+  for(let i=1;i<24;i++){const y=-n+2*n*i/24,a=P(0,y,0),b=P(0,y,.15);g.moveTo(a.x,a.y);g.lineTo(b.x,b.y)}g.stroke();
+  poly([[0,-n,.135],[0,n,.135],[0,n,.17],[0,-n,.17]],'#fff');
+  for(const y of [-n,n]){const a=P(0,y,-.05),b=P(0,y,.17);g.strokeStyle=col.ink;g.lineWidth=.03*a.k;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}
+}
+function drawBall(){
+  if(!shot)return;
+  const R=k=>Math.max(5,.034*k);
+  if(Math.abs(ball.x)<L&&Math.abs(ball.y)<B){const q=P(ball.x,ball.y,0);g.fillStyle='#0000006b';g.beginPath();g.ellipse(q.x,q.y,R(q.k)*1.1,R(q.k)*.6,0,0,7);g.fill()}
+  trail.forEach((t,i)=>{const q=P(t.x,t.y,t.z);g.globalAlpha=i/trail.length*.28;g.fillStyle='#fff';g.beginPath();g.arc(q.x,q.y,R(q.k)*(.4+.6*i/trail.length),0,7);g.fill()});
+  g.globalAlpha=1;const q=P(ball.x,ball.y,ball.z),r=R(q.k);
+  g.fillStyle='#fff';g.strokeStyle='#1b1024';g.lineWidth=1.5;g.beginPath();g.arc(q.x,q.y,r,0,7);g.fill();g.stroke();
+}
+function draw(){
+  if(!W)return;g.clearRect(0,0,W,H);
+  const fl=port?-.76:-.5;rect(-L-.02,L+.12,-B-.02,B+.06,fl,col.shade);
+  for(const x of [-1.08,1.08])for(const y of [B-.12,-B+.12]){const a=P(x,y,-.05),b=P(x*1.03,y,fl);g.strokeStyle=col.under;g.lineCap='round';g.lineWidth=.06*a.k;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}
+  if(port)paddle(END,pad.r,false,false);
+  if(port)poly([[-L,-B,0],[-L,B,0],[-L,B,-.07],[-L,-B,-.07]],col.under);
+  else{poly([[-L,-B,0],[L,-B,0],[L,-B,-.07],[-L,-B,-.07]],col.under);}
+  rect(-L,L,-B,B,0,col.table);
+  const w=.024;rect(-L,L,-B,-B+w,0,'#fff');rect(-L,L,B-w,B,0,'#fff');rect(-L,-L+w,-B,B,0,'#fff');rect(L-w,L,-B,B,0,'#fff');rect(-L,L,-.006,.006,0,'#ffffffcc');
+  if(port&&ball.x>0)drawBall();
+  net();
+  if(!port){paddle(-END,pad.l,true,true);paddle(END,pad.r,false,true);drawBall()}
+  else{if(ball.x<=0)drawBall();paddle(-END,pad.l,true,true)}
+}
+function loop(t){
+  raf=0;const dt=Math.min((t-last)/1000,.033);last=t;if(!paused&&seen){step(dt);draw();run()}
+}
+const run=()=>{if(!raf&&!paused&&seen){raf=requestAnimationFrame(loop)}};
+const label=()=>{$('pp').textContent=paused?'Play':'Pause';if(port&&mode==='auto')$('msg').textContent='Slide across the table to play me.'};
+
+function point2y(e){
+  const r=cv.getBoundingClientRect(),a=P(-END,-.8,.2),b=P(-END,.8,.2);
+  const v=port?(e.clientX-r.left-a.x)/(b.x-a.x):(e.clientY-r.top-a.y)/(b.y-a.y);
+  target=clamp(-.8+1.6*v,-.85,.85);
+}
+cv.addEventListener('pointermove',e=>{take();point2y(e)});
+cv.addEventListener('pointerdown',e=>{take();point2y(e)});
+cv.addEventListener('keydown',e=>{
+  const d={ArrowUp:1,ArrowLeft:1,ArrowDown:-1,ArrowRight:-1}[e.key];if(!d)return;
+  e.preventDefault();take();target=clamp(target+d*.16,-.85,.85);
+});
+$('pp').addEventListener('click',()=>{
+  if(mode==='over'){score=[0,0];show();mode='auto';shot=null;wait=0;paused=false;take();serve(1)}else paused=!paused;
+  label();last=performance.now();run();
+});
+const ro=new ResizeObserver(size);ro.observe(cv);
+const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;last=performance.now();run()});io.observe(cv);
+const mo=new MutationObserver(()=>{readColours();draw()});mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{readColours();draw()});
+
+size();pad.l=-.1;pad.r=.25;serve(1);shot.t=shot.t1*.62;place();pad.r=shot.y1*.7;draw();label();run();
+}
+</script>
+</body>
+</html>
